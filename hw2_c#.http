@@ -1,0 +1,6 @@
+@hw2_c__HostAddress = http://localhost:5263
+
+GET {{hw2_c__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
